@@ -1,0 +1,40 @@
+[
+  {
+    "id": "app-001",
+    "app_name": "Picsart",
+    "slug": "picsart",
+    "short_description": "Picsart is a photo and video editing application for Android.",
+    "full_description": "Discover Picsart editing tools, creative effects, filters, stickers and AI-powered features. Explore app information, requirements and our review.",
+    "features": [
+      "Photo Editing",
+      "AI Editing Tools",
+      "Filters and Effects",
+      "Stickers",
+      "Background Editing"
+    ],
+    "requirements": "Android 8.0 or later",
+    "cover_photo_url": "",
+    "additional_screenshots_url": [
+      "",
+      "",
+      ""
+    ],
+    "google_play_store_link": "https://play.google.com/store/search?q=Picsart&c=apps",
+    "app_size": "",
+    "app_version": "",
+    "developer": "PicsArt, Inc.",
+    "update_date": "",
+    "download_link": "",
+    "seo_title": "Picsart App Review, Features and Download Information",
+    "meta_description": "Explore Picsart features, editing tools, Android requirements and official download information.",
+    "keywords": [
+      "Picsart APK Download",
+      "Picsart Pro APK",
+      "Picsart Premium",
+      "Picsart Photo Editor",
+      "Picsart App Review",
+      "Picsart Features"
+    ],
+    "status": "draft"
+  }
+]
